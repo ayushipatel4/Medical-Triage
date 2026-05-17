@@ -82,6 +82,10 @@ ATTRA/
 
 ## *Getting Started*
 - Install and run virtual environment (venv) for Python (recommended)
+```bash
+python3 -m venv venv.  # creates separate instance of python
+source venv/bin/activate # activates instance
+```
 - Install necessary packages, e.g. streamlit.
 - Clone repository:
 ```bash
