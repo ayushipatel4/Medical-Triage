@@ -54,14 +54,14 @@ ATTRA/
 │
 ├── data/
 │   ├── diagnosis/
-│       └── dis_sympt_med_dataset.csv         # dataset for model (see link in "Getting Started")                            
+│       └── dis_sympt_med_dataset.csv         # Dataset for model (see link in "Getting Started")                            
 │   ├── photos/                               # Royalty‑free images for UI
 │   └── triage/
 │       ├── XGBoost_Triage_Model_AUC*.model   # Serialized XGBoost model for TT
 │       ├── feature_*.csv                     # Feature dictionaries for TT questionnaire mapping
 │       ├── response_template.csv             # Input schema for model inference
-│       └── rfe_log_complete.csv              # Comprehensive RFE log, used in triage.ipynb
-│       └── response_template.csv             # Input schema for model inference
+│       ├── rfe_log_complete.csv              # Comprehensive RFE log, used in triage.ipynb
+│       └── yale_dataset_extracted.csv        # (Optional) Dataset for model (see link in "Getting Started") 
 │
 ├── main.py                                   # Primary Streamlit application entry point
 │
