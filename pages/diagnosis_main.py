@@ -27,7 +27,7 @@ st.set_page_config(
     layout="wide"
 )
 
-DATA_PATH = "disease_symptom_medication_dataset_compressed.csv"
+DATA_PATH = "data/diagnosis/dis_sympt_med_dataset.csv"
 MODEL_BUNDLE_PATH = "triage_model_bundle.joblib"
 DB_PATH = "patient_records.db"
 
@@ -348,8 +348,7 @@ def train_and_save_bundle():
             ("clf", LogisticRegression(
                 max_iter=2000,
                 class_weight="balanced",
-                solver="lbfgs",
-                multi_class="auto"
+                solver="lbfgs"
             ))
         ])
     }
