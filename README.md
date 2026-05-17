@@ -96,6 +96,7 @@ cd DATA606-Capstone-Medical-Triage
 ```
 - Download following files from Google Drive:
   - dis_sympt_med_dataset.csv (https://drive.google.com/file/d/1NnLqQ1yMuP3N-vsRYp6zss0KCk8xlLvZ/view?usp=sharing)
+  - yale_dataset_extracted.csv (https://drive.google.com/file/d/11n8bBRBegeLY91J6wOGDCa1VjfzGVjTo/view?usp=sharing)
 - Run app:
 ```bash
 streamlit run main.py
