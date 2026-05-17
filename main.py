@@ -16,8 +16,6 @@ ATTRA provides three core tools:
 
 - **Diagnosis Tool** – Helps identify likely conditions based on symptoms  
 - **Triage Tool** – Assesses severity and recommends level of care  
-- **Treatment Tool** – Suggests safe, at-home treatment options when appropriate  
-""")
 
 # --- Learn More Button ---
 if st.button("Learn More"):
