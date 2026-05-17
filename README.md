@@ -53,6 +53,8 @@ Globally, medical facilities are inundated by the numbers of patients seeking em
 ATTRA/
 │
 ├── data/
+│   ├── diagnosis/
+│       └── dis_sympt_med_dataset.csv         # dataset for model (see link in "Getting Started")                            
 │   ├── photos/                               # Royalty‑free images for UI
 │   └── triage/
 │       ├── XGBoost_Triage_Model_AUC*.model   # Serialized XGBoost model for TT
@@ -92,6 +94,8 @@ source venv/bin/activate # activates instance
 git clone https://github.com/Harshyadav430/DATA606-Capstone-Medical-Triage.git
 cd DATA606-Capstone-Medical-Triage
 ```
+- Download following files from Google Drive:
+  - dis_sympt_med_dataset.csv (https://drive.google.com/file/d/1NnLqQ1yMuP3N-vsRYp6zss0KCk8xlLvZ/view?usp=sharing)
 - Run app:
 ```bash
 streamlit run main.py
