@@ -23,9 +23,35 @@ Globally, medical facilities are inundated by the numbers of patients seeking em
 ### *System Components*
 
 #### - Diagnosis Tool (DT)
-> DESCRIPTION
-> - HOW TOOL WORKS
+> The Diagnosis Tool predicts likely medical conditions using user symptoms, demographic details, BMI, medical history, and health-related risk factors. The system is designed to provide preliminary at-home clinical decision support and guide users toward appropriate next steps based on prediction confidence and risk severity.
+
+> Dataset used: disease_symptom_medication_dataset_compressed.csv containing disease labels, symptom indicators, medication mappings, and emergency-related information.
+Users provide:
+-Selected symptoms
+-Age, gender, blood group
+-Height and weight for BMI calculation
+-Medical history and location information
+Multiple machine learning models were evaluated using stratified cross-validation, including:
+-Random Forest,Extra Trees,Gradient Boosting,Logistic Regression
+The best-performing model was selected based on Macro F1 score and calibrated for probability confidence estimation.
+The model generates:
+-Top 3 predicted diseases
+-Confidence probabilities
+-Severity score
+-Risk classification and action timeline
+-Medication recommendations and emergency indicators
+
 > - OTHER DETAILS
+Includes rule-based clinical risk scoring using factors such as:
+-BMI
+-Age
+-Existing comorbidities
+-Respiratory and cardiovascular symptoms
+> Vitals interpretation logic is based on clinically accepted thresholds from AHA, WHO, CDC, ADA, and StatPearls references.
+> Provides AI-generated clinical interpretation reports summarizing prediction results and health guidance.
+> Supports nearby hospital and pharmacy lookup using OpenStreetMap Overpass API integration.
+> Includes vitals monitoring, symptom progression tracking, downloadable health reports, and local SQLite-based patient record storage.
+> Designed strictly as a decision-support prototype and not a replacement for licensed medical diagnosis or emergency care.
 
 #### - Triage Tool (TT)
 > The Triage Tool evaluates the urgency of users' symptoms and self-obtained vitals to evaluate whether they will likely be admitted or discharged from an emergency department.
